@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Foto mempelai wanita">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4eedf"/>
+      <stop offset="0.6" stop-color="#dfdac7"/>
+      <stop offset="1" stop-color="#a8b59a"/>
+    </linearGradient>
+    <pattern id="parang" width="90" height="90" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 20h90M0 60h90" stroke="#4e5f45" stroke-opacity="0.1" stroke-width="2"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#parang)"/>
+  <rect x="118" y="86" width="564" height="828" rx="282" fill="none" stroke="#c6a15b" stroke-opacity="0.7" stroke-width="2"/>
+  <rect x="138" y="106" width="524" height="788" rx="262" fill="#fffdf8" fill-opacity="0.2" stroke="#c6a15b" stroke-opacity="0.4"/>
+
+  <text x="400" y="470" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="190" fill="#26301f" fill-opacity="0.8">N</text>
+  <line x1="320" y1="520" x2="480" y2="520" stroke="#a8833f" stroke-opacity="0.7"/>
+  <text x="400" y="600" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="9" fill="#26301f" fill-opacity="0.55">FOTO MEMPELAI</text>
+  <text x="400" y="828" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="5" fill="#26301f" fill-opacity="0.7">Nurratikah INDAH BAROROH</text>
+</svg>

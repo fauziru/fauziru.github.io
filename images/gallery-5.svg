@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Ilustrasi galeri lima">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4eedf"/>
+      <stop offset="1" stop-color="#d9dfce"/>
+    </linearGradient>
+    <pattern id="lattice" width="120" height="120" patternUnits="userSpaceOnUse">
+      <path d="M60 0l60 60-60 60L0 60z" fill="none" stroke="#7d8f6d" stroke-opacity="0.25" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <rect width="900" height="900" fill="url(#lattice)"/>
+  <g transform="translate(450 450)">
+    <circle r="230" fill="#fffdf8" fill-opacity="0.55"/>
+    <g fill="none" stroke="#c6a15b" stroke-width="1.6">
+      <ellipse rx="70" ry="150" transform="rotate(0)"/>
+      <ellipse rx="70" ry="150" transform="rotate(60)"/>
+      <ellipse rx="70" ry="150" transform="rotate(120)"/>
+    </g>
+    <circle r="22" fill="#a8833f" fill-opacity="0.75"/>
+  </g>
+  <text x="450" y="805" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="9" fill="#4e5f45">SUKA DUKA BERSAMA</text>
+</svg>

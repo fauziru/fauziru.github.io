@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Ilustrasi galeri enam">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4e5f45"/>
+      <stop offset="1" stop-color="#26301f"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <g fill="none" stroke="#c6a15b" stroke-opacity="0.55">
+    <path d="M450 210c80 70 120 150 120 240s-40 170-120 240c-80-70-120-150-120-240s40-170 120-240Z"/>
+    <path d="M450 250c63 58 94 124 94 200s-31 142-94 200c-63-58-94-124-94-200s31-142 94-200Z" stroke-opacity="0.45"/>
+    <path d="M450 300c42 42 63 90 63 150s-21 108-63 150c-42-42-63-90-63-150s21-108 63-150Z" stroke-opacity="0.3"/>
+  </g>
+  <g fill="none" stroke="#f4eedf" stroke-opacity="0.34" stroke-width="1.2">
+    <path d="M180 700c60-30 120-30 180 0M540 700c60-30 120-30 180 0"/>
+    <path d="M210 740c50-25 100-25 150 0M540 740c50-25 100-25 150 0"/>
+    <path d="M240 780c40-20 80-20 120 0M540 780c40-20 80-20 120 0"/>
+  </g>
+  <text x="450" y="520" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="8" fill="#f4eedf" fill-opacity="0.75">GUNUNGAN</text>
+</svg>
