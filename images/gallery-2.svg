@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Ilustrasi galeri dua">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7d8f6d"/>
+      <stop offset="1" stop-color="#4e5f45"/>
+    </linearGradient>
+    <pattern id="parang" width="76" height="76" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 14h76M0 38h76M0 62h76" stroke="#f4eedf" stroke-opacity="0.16" stroke-width="1.5"/>
+      <path d="M0 26h76M0 50h76" stroke="#c6a15b" stroke-opacity="0.22" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <rect width="900" height="900" fill="url(#parang)"/>
+  <circle cx="450" cy="450" r="250" fill="#26301f" fill-opacity="0.18" stroke="#c6a15b" stroke-opacity="0.65"/>
+  <circle cx="450" cy="450" r="228" fill="none" stroke="#f4eedf" stroke-opacity="0.18"/>
+  <text x="450" y="470" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="74" fill="#fbf8f0" fill-opacity="0.92">F &amp; N</text>
+  <text x="450" y="525" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="8" fill="#f4eedf" fill-opacity="0.6">MOMEN KAMI</text>
+</svg>

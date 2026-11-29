@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Ilustrasi galeri empat">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ece2cd"/>
+      <stop offset="1" stop-color="#a8b59a"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <g fill="none" stroke="#4e5f45" stroke-opacity="0.5" stroke-width="2.5" stroke-linecap="round">
+    <path d="M450 760V310"/>
+    <path d="M450 700c-95 0-170-65-170-150 95 0 170 65 170 150Z"/>
+    <path d="M450 580c95 0 170-65 170-150-95 0-170 65-170 150Z"/>
+    <path d="M450 480c-85 0-150-55-150-130 85 0 150 55 150 130Z"/>
+    <path d="M450 380c85 0 150-55 150-130-85 0-150 55-150 130Z"/>
+    <path d="M450 300c-40 0-70-40-70-80 40 0 70 40 70 80Z"/>
+  </g>
+  <g fill="none" stroke="#c6a15b" stroke-opacity="0.6">
+    <path d="M300 790c100-30 200-30 300 0"/>
+    <path d="M330 820c80-22 160-22 240 0"/>
+  </g>
+</svg>

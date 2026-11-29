@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Fauzi dan Nurratikah, 12 Desember 2026">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d2518"/>
+      <stop offset="1" stop-color="#4e5f45"/>
+    </linearGradient>
+    <pattern id="kawung" width="90" height="90" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#c6a15b" stroke-opacity="0.1" stroke-width="1.2">
+        <ellipse cx="45" cy="22" rx="18" ry="26"/>
+        <ellipse cx="45" cy="68" rx="18" ry="26"/>
+        <ellipse cx="22" cy="45" rx="26" ry="18"/>
+        <ellipse cx="68" cy="45" rx="26" ry="18"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#kawung)"/>
+  <rect x="34" y="34" width="1132" height="562" fill="none" stroke="#c6a15b" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="50" y="50" width="1100" height="530" fill="none" stroke="#c6a15b" stroke-opacity="0.2"/>
+  <text x="600" y="230" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="12" fill="#c6a15b">THE WEDDING OF</text>
+  <text x="600" y="350" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="84" fill="#fbf8f0">Fauzi &amp; Nurratikah</text>
+  <line x1="470" y1="400" x2="730" y2="400" stroke="#c6a15b" stroke-opacity="0.7"/>
+  <text x="600" y="460" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" letter-spacing="8" fill="#f4eedf" fill-opacity="0.85">SABTU, 12 DESEMBER 2026</text>
+  <text x="600" y="520" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="6" fill="#a8b59a">UNDANGAN PERNIKAHAN</text>
+</svg>
